@@ -1,0 +1,122 @@
+*{
+    font-family: 'nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+   margin: 47px 0 144px 42px;
+}
+
+.header-link{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 21px;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 45px;
+}
+
+.header-button{
+    color: #ffffff;
+    background: #4CB538;
+    border-radius: 6px;
+    width: 124px;
+    height: 51px;
+    border: none;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 29px;
+    cursor: pointer;
+}
+
+.main-img{
+    width: 595px;
+    height: 500px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+section{
+    display: inline-block;
+    margin-left: 85px;
+}
+
+h1{
+    font-weight: 800;
+    font-size: 66px;
+    line-height: 82px;
+    color: #17233D;
+}
+
+p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+    width: 550px;
+}
+
+.main-button{
+    color: #6FBF44;
+    background: none;
+    border: none;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px){
+    header{
+        margin: 0px 0px 0px 0px;
+    }
+    .header-link{
+        display: none;
+    }
+    .header-button{
+        position: fixed;
+        right: 20px;
+        top: 20px;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100vw;
+        margin-top: 20vh;
+        position: relative;
+    }
+    section {
+        margin-left: 0; /* remove margens que atrapalham */
+        text-align: center; /* centraliza texto */
+        width: 80vw; /* largura responsiva */
+    }
+    h1{
+        font-size: 30px;
+        line-height: 30px;
+        width: 80vw;
+        text-align: center;
+    }
+    p{
+        font-size: 20px;
+        line-height: 40px;
+        width: 80vw;
+        text-align: center;
+    }
+    .main-button{
+        font-size: 18px;
+        align-items: center;
+    }
+    .main-img{
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        position: fixed;
+        bottom: 2vh;
+    }
+}
